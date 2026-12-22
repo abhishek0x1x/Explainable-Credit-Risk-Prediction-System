@@ -10,6 +10,10 @@ CrediLens is a machine learning project that predicts loan default risk using ap
 - Apply probability calibration and threshold optimisation.
 - Interpret model predictions using SHAP.
 
+## Live Demo
+
+🚀 **Try CrediLens:** [Open Live Application](https://xcrprediction0x1x.streamlit.app/)
+
 ## Tech Stack
 
 - Python
